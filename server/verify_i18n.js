@@ -1,0 +1,12 @@
+const en = require('../client/public/locales/en/common.json');
+const hi = require('../client/public/locales/hi/common.json');
+const ml = require('../client/public/locales/ml/common.json');
+const pa = require('../client/public/locales/pa/common.json');
+console.log('EN keys:', Object.keys(en).length);
+console.log('HI keys:', Object.keys(hi).length);
+console.log('ML keys:', Object.keys(ml).length);
+console.log('PA keys:', Object.keys(pa).length);
+console.log('EN dashboard:', en.dashboard);
+console.log('HI dashboard:', hi.dashboard);
+console.log('HI farms:', hi.farms);
+console.log('HI pending_tasks:', hi.pending_tasks);

@@ -1,0 +1,17 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: agrisense-postgres
+    restart: unless-stopped
+    ports:
+      - "5433:5433"
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: agrisense
+      PGPORT: 5433
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+volumes:
+  pgdata:

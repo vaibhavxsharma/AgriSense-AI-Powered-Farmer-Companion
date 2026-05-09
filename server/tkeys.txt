@@ -1,0 +1,311 @@
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:84:      datasets: [{ label: t('by_state') || 'By State', data: arr.map((d: any) => d.count), backgroundColor: '#16a34a' }],
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:92:      datasets: [{ label: t('by_city') || 'By City', data: arr.map((d: any) => d.count), backgroundColor: '#22c55e' }],
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:123:      <h1 className="text-2xl font-semibold tracking-tight">{t('geo_analytics') || 'Geo Analytics'}</h1>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:127:          <div className="flex items-center gap-2"><Map className="w-5 h-5 text-emerald-700" /><CardTitle>{t('filters') || 'Filters'}</CardTitle></div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:132:              <Label title="Filter users by state">{t('state') || 'State'}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:134:                <option value="">{t('all') || 'All'}</option>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:141:              <Label title="Filter within the selected state">{t('city') || 'City'}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:143:                <option value="">{t('all') || 'All'}</option>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:150:              <Label title="Filter within the selected city">{t('constituency') || 'Constituency'}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:152:                <option value="">{t('all') || 'All'}</option>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:158:            <Button onClick={load}>{t('apply_filters') || 'Apply Filters'}</Button>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:177:              <CardHeaderTitle icon={<BarChart3 className="w-5 h-5 text-emerald-700" aria-hidden="true" />} title={t('distribution') || 'Distribution'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:182:                  <input type="checkbox" checked={showState} onChange={(e) => setShowState(e.target.checked)} /> {t('state') || 'State'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:185:                  <input type="checkbox" checked={showCity} onChange={(e) => setShowCity(e.target.checked)} /> {t('city') || 'City'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:188:                  {t('top_n') || 'Top N'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:196:                      <EmptyState title={t('no_items_yet') || 'No items yet.'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:205:                      <EmptyState title={t('no_items_yet') || 'No items yet.'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:216:              <CardHeaderTitle icon={<PieChart className="w-5 h-5 text-emerald-700" aria-hidden="true" />} title={t('by_constituency') || 'By Constituency'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:220:                <EmptyState title={t('no_items_yet') || 'No items yet.'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:230:                  <div className="font-medium text-gray-700">{t('top_states') || 'Top States'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:232:                    <EmptyState title={t('no_items_yet') || 'No items yet.'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:240:                  <div className="font-medium text-gray-700">{t('top_cities') || 'Top Cities'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\geo\page.tsx:242:                    <EmptyState title={t('no_items_yet') || 'No items yet.'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\login\page.tsx:24:      setError(t('email_domain_not_allowed') || 'Email domain not allowed. Use an official government email.');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\login\page.tsx:35:      setMessage(t('admin_logged_in_redirect') || 'Logged in as admin. Redirecting...');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\login\page.tsx:38:      setError(e.message || (t('login_failed') || 'Login failed'));
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\login\page.tsx:48:          <h1 className="text-2xl font-semibold tracking-tight mb-1">{t('admin_login') || 'Admin Login'}</h1>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\login\page.tsx:49:          <p className="text-gray-600 text-sm mb-4">{t('gov_email_note') || 'Use your official government email (e.g., @kerala.gov.in, @punjab.gov.in, @up.gov.in)'}</p>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\login\page.tsx:52:            <Label>{t('email') || 'Email'}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\login\page.tsx:63:              <input type="radio" name="mode" checked={mode==='password'} onChange={() => setMode('password')} /> {t('password') || 'Password'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\login\page.tsx:66:              <input type="radio" name="mode" checked={mode==='otp'} onChange={() => setMode('otp')} /> {t('otp') || 'OTP'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\login\page.tsx:72:              <Label>{t('password') || 'Password'}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\login\page.tsx:81:              <Label>{t('otp') || 'OTP'}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\login\page.tsx:88:              <p className="text-xs text-gray-600">{t('admin_otp_demo_note') || 'For the hackathon demo, the admin OTP is 000000 (configured on backend).'}</p>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\login\page.tsx:93:            {loading ? (t('verifying') || 'Verifying…') : (t('login') || 'Login')}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:97:  if (loading) return <div className="max-w-4xl mx-auto">{t('loading_dashboard') || 'Loading dashboard…'}</div>;
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:120:            <h1 className="text-2xl font-semibold tracking-tight">{t('admin_dashboard') || 'Admin Dashboard'}</h1>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:122:              <Button href="/admin/geo" variant="outline" size="sm" className="inline-flex items-center gap-1"><Map className="w-4 h-4" /> {t('geo_analytics') || 'Geo Analytics'}</Button>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:132:              <p className="text-sm text-gray-600">{t('registered_farmers') || 'Registered Farmers'}</p>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:138:              <p className="text-sm text-gray-600">{t('farms') || 'Farms'}</p>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:144:              <p className="text-sm text-gray-600">{t('active_crop_cycles') || 'Active Crop Cycles'}</p>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:153:          <CardHeaderTitle icon={<BarChart3 className="w-5 h-5 text-emerald-700" />} title={t('weekly_issues_last7') || 'Weekly Issues (last 7 days)'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:157:<EmptyState title={t('no_recent_issues') || 'No recent issues logged.'} icon={<BarChart3 className="w-4 h-4 text-emerald-700" />} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:170:              <CardHeaderTitle icon={<Megaphone className="w-5 h-5 text-emerald-700" />} title={t('broadcast_advisory') || 'Broadcast Advisory'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:173:              <p className="text-sm text-gray-600">{t('send_short_advisory_note') || 'Send a short advisory. Optionally target by location.'}</p>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:176:              <label className="block text-sm font-medium">{t('state') || 'State'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:178:                <option value="">{t('all') || 'All'}</option>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:185:              <label className="block text-sm font-medium">{t('city') || 'City'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:187:                <option value="">{t('all') || 'All'}</option>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:194:              <label className="block text-sm font-medium">{t('constituency') || 'Constituency'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:196:                <option value="">{t('all') || 'All'}</option>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:203:          <textarea value={message} onChange={(e) => setMessage(e.target.value)} className="w-full rounded-md border px-3 py-2" rows={3} placeholder={t('advisory_placeholder') || 'e.g., Heavy rain expected in next 24h. Avoid spraying.'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:205:            <Button onClick={onBroadcast} disabled={!message.trim()}>{t('send_broadcast') || 'Send Broadcast'}</Button>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\admin\page.tsx:208:                <p className="text-green-700 text-sm">{(t('delivered_to') || 'Delivered to')} {deliveries} {(t('users') || 'users')}.</p>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\alerts\page.tsx:25:        setError(t('failed_to_load_alerts') || 'Failed to load alerts');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\alerts\page.tsx:52:        <h1 className="text-3xl font-semibold mb-4">{t('my_alerts') || 'Notifications'}</h1>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\alerts\page.tsx:55:          <EmptyState title={t('no_alerts_yet') || 'No alerts yet.'} icon={<Bell className="w-4 h-4 text-amber-700" />} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:40:      setMessage(t('otp_sent_note') || 'OTP sent. Enter the code you received (or use 000000 in demo mode).');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:43:      setError(e.message || (t('failed_request_otp') || 'Failed to request OTP'));
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:56:      setMessage(t('logged_in_success') || 'Logged in successfully.');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:59:      setError(e.message || (t('failed_login') || 'Failed to login'));
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:71:      setMessage(t('logged_in_success') || 'Logged in successfully.');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:74:      setError(e.message || (t('failed_login') || 'Failed to login'));
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:84:          <h1 className="text-2xl font-semibold tracking-tight mb-4">{t('login') || 'Login'}</h1>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:91:                  <FormField label={t('farmer_name') || "Farmer's Name"}>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:94:                  <FormField label={t('phone_number') || 'Phone Number'} hint="+919876543210">
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:100:                <FormField label={t('email') || 'Email'}>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:104:              <FormField label={t('password') || 'Password'}>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:108:                {loading ? (t('verifying') || 'Verifying…') : (t('sign_in') || 'Sign in')}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:113:                  {mode === 'password-email' ? (t('sign_in_with_phone') || 'Sign in with Phone') : (t('sign_in_with_email') || 'Sign in with Email')}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:116:                  {t('sign_in_with_otp') || 'Sign in with Phone OTP'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:125:              <FormField label={t('phone_number') || 'Phone Number'} hint="+919876543210">
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:130:                  {loading ? (t('loading') || '…') : (t('send_otp_button') || 'Send OTP')}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:132:                <Button variant="outline" onClick={() => setMode('password-phone')}>{t('back') || 'Back'}</Button>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:134:              <FormField label={t('enter_otp') || 'Enter OTP'} hint={t('demo_mode_note') || 'Demo Mode: Use OTP 000000 after requesting.'}>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:138:                {loading ? (t('loading') || '…') : (t('verify_login_button') || 'Verify & Login')}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:148:            <span>{t('not_registered') || 'Not registered yet?'}</span>{' '}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\login\page.tsx:149:            <a href="/auth/signup" className="text-brand hover:underline">{t('sign_up') || 'Sign Up'}</a>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\signup\page.tsx:23:      setError(t('passwords_do_not_match') || 'Passwords do not match');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\signup\page.tsx:30:      setMessage(t('signup_success') || 'Account created successfully. You can now log in.');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\signup\page.tsx:34:      setError(e.message || (t('signup_failed') || 'Failed to sign up'));
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\signup\page.tsx:44:          <h1 className="text-2xl font-semibold tracking-tight mb-4">{t('sign_up') || 'Sign Up'}</h1>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\signup\page.tsx:46:            <FormField label={t('farmer_name') || "Farmer's Name"}>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\signup\page.tsx:49:            <FormField label={t('phone_number') || 'Phone Number'} hint="+919876543210">
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\signup\page.tsx:52:            <FormField label={`${t('email') || 'Email'} (${t('optional') || 'optional'})`}>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\signup\page.tsx:55:            <FormField label={t('create_password') || 'Create Password'}>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\signup\page.tsx:58:            <FormField label={t('confirm_password') || 'Confirm Password'}>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\signup\page.tsx:62:              {loading ? (t('creating') || 'Creating…') : (t('create_account') || 'Create Account')}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\signup\page.tsx:71:            <span>{t('already_have_account') || 'Already have an account?'}</span>{' '}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\auth\signup\page.tsx:72:            <a href="/auth/login" className="text-brand hover:underline">{t('login') || 'Login'}</a>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\chat\page.tsx:37:    if (!msg) { setError(t('ask_question')); return; }
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\chat\page.tsx:84:      const q = searchParams?.get('q');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\chat\page.tsx:105:          <h1 className="text-xl md:text-2xl font-bold tracking-tight text-gray-900 dark:text-gray-100">{t('chat_title') || 'Ask AgriSense'}</h1>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\chat\page.tsx:116:              <div className="text-gray-500 dark:text-gray-400 font-medium leading-relaxed">{t('question_placeholder') || 'Ask anything about your crop, weather, irrigation or pests…'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\chat\page.tsx:147:            <VoiceButton onTranscript={(tx) => doAsk(tx)} title={t('voice') || 'Voice'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\chat\page.tsx:152:              placeholder={t('ask_question') || 'Type your message…'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\chat\page.tsx:160:                placeholder={t('crop_optional') || 'Crop'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\chat\page.tsx:165:              {loading ? (t('thinking') || 'Thinking') : (t('ask_button') || 'Send')}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:99:        setAError(t('failed_to_load_alerts') || 'Could not load alerts');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:114:        setWError(t('could_not_load_weather') || 'Could not load weather');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:125:        setWError(t('could_not_load_weather') || 'Could not load weather');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:169:        if (st) params.set('state', st);
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:170:        if (ct) params.set('city', ct);
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:268:    t('reminder_soil_moisture') || 'Soil moisture check',
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:269:    t('reminder_next_irrigation') || 'Next irrigation in 2 days',
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:270:    t('reminder_pest_scout') || 'Pest scout: Brown planthopper',
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:271:    t('reminder_fertilizer') || 'Fertilizer reminder: NPK',
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:276:    { href: '/dashboard', label: t('dashboard') || 'Dashboard', icon: <Home className="w-5 h-5" /> },
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:277:    { href: '/farms', label: t('farms') || 'Farms', icon: <Leaf className="w-5 h-5" /> },
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:278:    { href: '/alerts', label: t('my_alerts') || 'Notifications', icon: <Bell className="w-5 h-5" /> },
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:279:    { href: '/market-trends', label: t('market_trends') || 'Mandi', icon: <LineChart className="w-5 h-5" /> },
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:280:    { href: '/pest-decision', label: t('pest_check') || 'Pest Control', icon: <Bug className="w-5 h-5" /> },
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:281:    { href: '/chat', label: t('chat_title') || 'AI Chat', icon: <MessageSquare className="w-5 h-5" /> },
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:282:    { href: '/schemes', label: t('advisories') || 'Schemes', icon: <BookOpen className="w-5 h-5" /> },
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:283:    { href: '/buy-sell', label: t('market_watchlist') || 'Buy/Sell', icon: <ShoppingCart className="w-5 h-5" /> },
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:284:    { href: '/forum', label: t('users') || 'Forum', icon: <Users className="w-5 h-5" /> },
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:285:    { href: '/grievances', label: t('feedback') || 'Grievance Redressal', icon: <AlertCircle className="w-5 h-5" /> },
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:286:    { href: '/hardware', label: t('hardware_data') || 'Hardware Data', icon: <Cpu className="w-5 h-5" /> },
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:287:    { href: '/submit', label: t('my_profile') || 'My Profile', icon: <UserIcon className="w-5 h-5" /> },
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:353:                  {new Intl.DateTimeFormat('en-US', { weekday: 'short', day: 'numeric', month: 'short' }).format(new Date())}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:367:                  {new Intl.DateTimeFormat('en-US', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' }).format(new Date())}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\dashboard\page.tsx:415:                  {weather?.current?.weather?.[0]?.main === 'Rain' ? (t('rain_expected_today') || 'Rain expected today') : (t('no_rain_today') || 'No Rain Today')}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:136:            <h1 className="text-2xl font-bold tracking-tight text-text-high">{t('hello') || 'Hello'} {farmerName ? `${farmerName},` : ''}</h1>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:137:            <div className="text-text-med font-medium">{t('you_have_farms') || 'You have'} {farms.length} {t('farms') || 'farms'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:140:            <Plus className="w-4 h-4" /> {t('add_farm') || 'Add Farm'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:147:            <div className="text-gray-500 text-sm">{t('total_area') || 'Total Area'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:151:            <div className="text-gray-500 text-sm">{t('crops') || 'Crops'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:155:            <div className="text-gray-500 text-sm">{t('pending_tasks') || 'Pending Tasks'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:189:                <div className="text-sm text-text-med font-medium">{t('crop') || 'Crop'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:193:                <div className="text-sm text-text-med font-medium">{t('area') || 'Area'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:197:                <div className="text-sm text-text-med font-medium">{t('status') || 'Status'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:238:              <div className="text-sm font-bold text-text-high mb-2">{t('ai_predictions_for') || 'AI Predictions for'} {details.farm.name}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:241:                  <div className="text-sm text-text-med font-medium">{t('yield_forecast') || 'Yield Forecast'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:248:                  <div className="text-sm text-text-med font-medium">{t('pest_risk') || 'Pest Risk'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:252:                  <div className="text-sm text-text-med font-medium">{t('water_requirement') || 'Water Requirement'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:264:              <div className="text-lg font-bold text-text-high">{t('task_checklist') || 'Task Checklist'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:265:              <div className="text-xs text-text-med font-medium">{progress}% {t('complete') || 'complete'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:281:        {loading && <div className="text-sm text-gray-600 mt-4">{t('loading') || 'Loading…'}</div>}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:292:                <h2 className="text-xl font-semibold">🌱 {t('add_farm') || 'Add Farm'}</h2>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:298:                <div className="text-sm font-semibold mb-3">🟢 {t('quick_add') || 'Quick Add – essentials'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:416:            <h2 className="text-xl font-semibold">{t('update_details') || 'Update Details'}</h2>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:422:              <label className="block text-sm text-gray-700 mb-1">{t('farm_name') || 'Farm Name'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:426:              <label className="block text-sm text-gray-700 mb-1">{t('village') || 'Village'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:430:              <label className="block text-sm text-gray-700 mb-1">{t('district') || 'District'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:434:              <label className="block text-sm text-gray-700 mb-1">{t('state') || 'State'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:438:              <label className="block text-sm text-gray-700 mb-1">{t('location') || 'Location (Lat, Lon)'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:446:                  if (!navigator.geolocation) { alert('Geolocation not supported'); return; }
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:466:                    (err) => { alert('Could not detect location: ' + err.message); },
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:476:              <label className="block text-sm text-gray-700 mb-1">{t('area') || 'Area'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:480:              <label className="block text-sm text-gray-700 mb-1">{t('unit') || 'Unit'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:487:              <label className="block text-sm text-gray-700 mb-1">{t('soil_type') || 'Soil Type'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:491:              <label className="block text-sm text-gray-700 mb-1">{t('water_source') || 'Water Source'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:502:              <label className="block text-sm text-gray-700 mb-1">{t('crop_name') || 'Crop'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:509:              <label className="block text-sm text-gray-700 mb-1">{t('variety') || 'Variety'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:513:              <label className="block text-sm text-gray-700 mb-1">{t('stage') || 'Stage'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:524:              <label className="block text-sm text-gray-700 mb-1">{t('sowing_date') || 'Sowing Date'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:528:              <label className="block text-sm text-gray-700 mb-1">{t('expected_harvest_date') || 'Expected Harvest Date'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:537:              {saving ? (t('saving') || 'Saving…') : (t('save_changes') || 'Save Changes')}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:539:            <button onClick={onClose} className="rounded-full bg-white border px-4 py-2">{t('cancel') || 'Cancel'}</button>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:543:            <div className="text-base font-semibold mb-2">{t('uploads') || 'Uploads'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:546:                <label className="block text-sm text-gray-700 mb-1">{t('upload_photos') || 'Upload Farm Photos'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:550:                <label className="block text-sm text-gray-700 mb-1">{t('upload_soil_report') || 'Upload Soil Test Report'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:665:          <label className="block text-sm text-gray-700 mb-1">{t('farm_name') || 'Farm Name / Nickname'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:669:          <label className="block text-sm text-gray-700 mb-1">{t('village') || 'Village'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:673:          <label className="block text-sm text-gray-700 mb-1">{t('district') || 'District'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:677:          <label className="block text-sm text-gray-700 mb-1">{t('state') || 'State'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:682:            <label className="block text-sm text-gray-700 mb-1">{t('farm_size') || 'Farm Size'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:686:            <label className="block text-sm text-gray-700 mb-1">{t('unit') || 'Unit'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:693:            <label className="block text-sm text-gray-700 mb-1">{t('water_source') || 'Water Source'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:705:          <label className="block text-sm text-gray-700 mb-1">{t('location') || 'Location (Lat, Lon)'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:713:              if (!navigator.geolocation) { alert('Geolocation not supported'); return; }
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:733:                (err) => { alert('Could not detect location: ' + err.message); },
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:743:          <label className="block text-sm text-gray-700 mb-1">{t('soil_type') || 'Soil Type'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:747:          <label className="block text-sm text-gray-700 mb-1">{t('crop_name') || 'Current Crop'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:754:          <label className="block text-sm text-gray-700 mb-1">{t('variety') || 'Variety'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:758:          <label className="block text-sm text-gray-700 mb-1">{t('stage') || 'Stage of Crop'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:769:          <label className="block text-sm text-gray-700 mb-1">{t('sowing_date') || 'Sowing / Planting Date'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:773:          <label className="block text-sm text-gray-700 mb-1">{t('expected_harvest_date') || 'Expected Harvest Date'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:780:          {showOptional ? (t('hide_optional') || 'Hide Optional') : (t('show_optional') || 'Show Optional (for better predictions)')}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:787:            <label className="block text-sm text-gray-700 mb-1">{t('soil_ph') || 'Soil pH'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:791:            <label className="block text-sm text-gray-700 mb-1">{t('organic_carbon') || 'Organic Carbon %'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:807:            <label className="block text-sm text-gray-700 mb-1">{t('drainage') || 'Drainage condition'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:811:            <label className="block text-sm text-gray-700 mb-1">{t('soil_test_report_url') || 'Soil Test Report URL'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:815:            <label className="block text-sm text-gray-700 mb-1">{t('irrigation_system') || 'Irrigation System'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:819:            <label className="block text-sm text-gray-700 mb-1">{t('water_availability') || 'Water Availability'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:823:            <label className="block text-sm text-gray-700 mb-1">{t('previous_crops') || 'Previous Crops (comma separated)'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:827:            <label className="block text-sm text-gray-700 mb-1">{t('rotation_pattern') || 'Crop Rotation Pattern'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:831:            <label className="block text-sm text-gray-700 mb-1">{t('seed_source') || 'Seed Source'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:835:            <label className="block text-sm text-gray-700 mb-1">{t('primary_goal') || 'Primary Goal'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:839:            <label className="block text-sm text-gray-700 mb-1">{t('challenges') || 'Challenges Faced'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:843:            <label className="block text-sm text-gray-700 mb-1">{t('preferred_language') || 'Preferred Language'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:847:            <label className="block text-sm text-gray-700 mb-1">{t('photos_urls') || 'Upload Farm Photos (URLs, one per line)'}</label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:857:          {submitting ? (t('saving') || 'Saving…') : (t('save_farm') || 'Save Farm')}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\farms\page.tsx:860:          {showOptional ? (t('hide_optional') || 'Hide Optional') : (t('add_more_details') || 'Add more details')}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\feedback\page.tsx:26:      setStatus(t('sent_queued_feedback') || 'Sent queued feedback');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\feedback\page.tsx:42:      setStatus(t('thanks_feedback') || 'Thanks for your feedback!');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\feedback\page.tsx:51:        setStatus(t('offline_feedback_saved') || 'You are offline. Feedback saved and will be sent later.');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\feedback\page.tsx:59:      <h1 className="text-2xl font-semibold">{t('feedback') || 'Feedback'}</h1>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\feedback\page.tsx:60:      <p className="text-sm text-gray-600">{t('feedback_note') || 'Share suggestions or issues. If offline, we will queue it and send later.'}</p>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\feedback\page.tsx:61:      <Textarea value={text} onChange={(e) => setText(e.target.value)} rows={4} placeholder={t('type_here') || 'Type here...'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\feedback\page.tsx:63:        <Button onClick={submit} disabled={!text.trim()} size="sm">{t('submit') || 'Submit'}</Button>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\feedback\page.tsx:64:        <Button href="/dashboard" variant="outline" size="sm">{t('back_to_dashboard') || 'Back to Dashboard'}</Button>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\market-trends\page.tsx:88:        { label: t('avg') || 'Avg', data: avg, borderColor: '#16a34a', backgroundColor: 'rgba(22,163,74,0.1)', tension: 0.2, borderWidth: dataSaver ? 1 : 2, pointRadius: dataSaver ? 0 : 2 },
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\market-trends\page.tsx:89:        { label: t('min') || 'Min', data: min, borderColor: '#93c5fd', backgroundColor: 'rgba(147,197,253,0.15)', tension: 0.2, borderWidth: dataSaver ? 1 : 2, pointRadius: dataSaver ? 0 : 2 },
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\market-trends\page.tsx:90:        { label: t('max') || 'Max', data: max, borderColor: '#fda4af', backgroundColor: 'rgba(253,164,175,0.15)', tension: 0.2, borderWidth: dataSaver ? 1 : 2, pointRadius: dataSaver ? 0 : 2 },
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\market-trends\page.tsx:131:        <h1 className="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-100">{t('market_trends') || 'Market Trends'}</h1>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\market-trends\page.tsx:138:            <Label className="mb-2 block text-sm font-medium text-gray-700 dark:text-gray-300">{t('state') || 'State'}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\market-trends\page.tsx:140:              <option value="">{t('all') || 'All'}</option>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\market-trends\page.tsx:145:            <Label className="mb-2 block text-sm font-medium text-gray-700 dark:text-gray-300">{t('city') || 'City'}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\market-trends\page.tsx:147:              <option value="">{t('all') || 'All'}</option>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\market-trends\page.tsx:152:            <Label className="mb-2 block text-sm font-medium text-gray-700 dark:text-gray-300">{t('crop_optional') || 'Crop'}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\market-trends\page.tsx:158:            <Button onClick={load} className="flex-1">{t('refresh') || 'Refresh'}</Button>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\market-trends\page.tsx:159:            <VoiceButton onTranscript={async () => { await load(); setTimeout(() => { try { const last = series[series.length-1]; if (last) speak(`Average price today is rupees ${Math.round(last.avgPrice)}. Minimum ${Math.round(last.minPrice)}, maximum ${Math.round(last.maxPrice)}.`); } catch {} }, 120); }} title={t('voice') || 'Voice'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\market-trends\page.tsx:184:                  <CardTitle>{t('market_trends') || 'Market Trends'}</CardTitle>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\market-trends\page.tsx:192:                title={t('speak') || 'Speak'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\market-trends\page.tsx:195:                {t('speak') || 'Speak'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\market-trends\page.tsx:204:              {t('prices_note') || 'Prices in ₹ (indicative, per unit)'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\market-trends\page.tsx:211:        <EmptyState title={t('no_items_yet') || 'No items yet.'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\offline\page.tsx:15:        <h1 className="text-2xl font-semibold tracking-tight">{t('offline_title') || 'You are offline'}</h1>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\offline\page.tsx:16:        <p className="text-gray-700 text-sm">{t('offline_message') || 'Some features are unavailable without internet. Please check your connection and try again.'}</p>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\offline\page.tsx:18:          <Button onClick={retry} aria-label={t('retry') || 'Retry'}>{t('retry') || 'Retry'}</Button>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\offline\page.tsx:19:          <Button href="/" variant="outline" aria-label={t('go_home') || 'Go Home'}>{t('go_home') || 'Go Home'}</Button>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\offline\page.tsx:21:        <div className="text-xs text-gray-500">{t('offline_tip') || 'Tip: You can still view previously loaded weather and market data if cached.'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\page.tsx:112:        const res = await fetch(`/api/market/trends?crop=${encodeURIComponent('Rice')}&state=KERALA&city=KANNUR`);
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\page.tsx:146:                  <h3 className="text-lg font-semibold">{t('weather') || 'Weather'}</h3>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\page.tsx:148:                    <div>{t('location') || 'Location'}: {weather?.lat && weather?.lon ? `${weather.lat.toFixed?.(2)}, ${weather.lon.toFixed?.(2)}` : '—'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\page.tsx:149:                    <div>{t('temp') || 'Temp'}: {Number.isFinite(weather?.current?.temp) ? `${Math.round(weather.current.temp)}°` : '—'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\page.tsx:150:                    <div>{t('humidity') || 'Humidity'}: {Number.isFinite(weather?.current?.humidity) ? `${Math.round(weather.current.humidity)}%` : '—'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\page.tsx:151:                    <div>{t('wind') || 'Wind'}: {Number.isFinite(weather?.current?.wind_speed) ? Math.round(weather.current.wind_speed) : '—'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\page.tsx:162:                  <h3 className="text-lg font-semibold truncate" title={t('pest_check') || 'Pest Check'}>{t('pest_check') || 'Pest Check'}</h3>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\page.tsx:163:                  <p className="text-sm text-gray-700 dark:text-gray-300 mt-1">{t('analyze_title') || 'Analyze crop image for issues'}</p>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\page.tsx:165:                    <Button href="/pest-detection" variant="outline" size="sm" className="w-max">{t('analyze_button') || 'Analyse Image'}</Button>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\page.tsx:176:                  <h3 className="text-lg font-semibold">{t('market_trends') || 'Market Trends'}</h3>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\page.tsx:196:                  <h3 className="text-lg font-semibold">{t('ask_question') || 'Ask Question'}</h3>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\page.tsx:207:                  <h3 className="text-lg font-semibold">{t('get_started') || 'Get Started'}</h3>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\page.tsx:218:                  <h3 className="text-lg font-semibold">{t('for_officers') || 'For Officers'}</h3>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:47:      const canvas = document.createElement('canvas');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:48:      const img = document.createElement('img');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:82:      setError(t('photo_label') || 'Please select an image first.');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:129:                <Label>{t('crop_optional')}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:140:                <Label>{t('photo_label')}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:193:                <Label>{t('notes_optional')}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:208:                  <VoiceButton onTranscript={(tx) => setNotes(tx)} title={t('voice') || 'Voice'} className="shrink-0" />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:213:                {t('location')}: {coords.lat?.toFixed(4) || '—'}, {coords.lon?.toFixed(4) || '—'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:223:                    {t('analyzing') || 'Analyzing…'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:226:                  (t('analyze_button') || 'Analyze Image')
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:236:                  <h2 className="text-xl font-semibold">{t('result_title') || 'Result'}</h2>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:243:                      if (result?.prediction) parts.push(`${t('prediction_label') || 'Prediction'}: ${result.prediction}`);
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:250:                    {t('speak') || 'Speak'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:255:                    <span className="font-medium">{t('prediction_label') || 'Prediction'}:</span> {result.prediction}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:261:                    <p className="font-medium">{t('likely_causes') || 'Likely Causes'}</p>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:271:                    <p className="font-medium">{t('recommended_actions') || 'Recommended Actions'}</p>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:281:                    <p className="font-medium">{t('advisories')}</p>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\pest-detection\page.tsx:290:                  {t('model_label') || 'Model'}: {result.model || 'demo'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\qr\page.tsx:43:      const a = document.createElement('a');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\qr\page.tsx:51:  if (!data) return <div className="max-w-md mx-auto">{t('loading') || 'Loading…'}</div>;
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\qr\page.tsx:57:      <h1 className="text-2xl font-semibold">{t('farmer_qr_id') || 'Farmer QR ID'}</h1>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\qr\page.tsx:62:        <Button onClick={onDownload} variant="outline" size="sm">{t('download_qr') || 'Download QR'}</Button>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\qr\page.tsx:63:        <Button href="/dashboard" size="sm">{t('back_to_dashboard') || 'Back to Dashboard'}</Button>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\qr\page.tsx:65:      <div className="text-xs text-gray-500">{t('qr_tip') || 'This QR contains a minimal public summary (no full phone number). For demo only; backend resolver not implemented.'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\settings\page.tsx:22:      <h1 className="text-2xl font-semibold tracking-tight">{t('settings') || 'Settings'}</h1>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\settings\page.tsx:26:          <CardHeaderTitle icon={<Globe className="w-5 h-5 text-emerald-700" aria-hidden="true" />} title={t('language') || 'Language'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\settings\page.tsx:30:            <Label>{t('language') || 'Language'}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\settings\page.tsx:42:          <CardHeaderTitle icon={<Gauge className="w-5 h-5 text-emerald-700" aria-hidden="true" />} title={t('data_saver') || 'Data Saver'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\settings\page.tsx:47:              {dataSaver ? (t('data_saver_on') || 'Data Saver: ON') : (t('data_saver_off') || 'Data Saver: OFF')}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\settings\page.tsx:49:            <div className="text-sm text-gray-600">{t('data_saver_note') || 'Reduce chart points and hide effects to save data.'}</div>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\settings\page.tsx:56:          <CardHeaderTitle icon={mode === 'dark' ? <Moon className="w-5 h-5 text-emerald-700" aria-hidden="true" /> : <Sun className="w-5 h-5 text-emerald-700" aria-hidden="true" />} title={t('theme') || 'Theme'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\settings\page.tsx:60:            <Button variant={mode === 'light' ? 'primary' : 'outline'} onClick={() => setMode('light')}>{t('light') || 'Light'}</Button>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\settings\page.tsx:61:            <Button variant={mode === 'dark' ? 'primary' : 'outline'} onClick={() => setMode('dark')}>{t('dark') || 'Dark'}</Button>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\settings\page.tsx:62:            <Button variant="outline" onClick={toggle}>{t('toggle') || 'Toggle'}</Button>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\submit\page.tsx:104:      setToast(t('location_saved') || 'Profile Updated!');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\submit\page.tsx:111:      setError(e.message || (t('failed_to_submit') || 'Failed to submit'));
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\submit\page.tsx:131:        <h1 className="text-2xl font-bold tracking-tight text-text-high">{t('my_profile') || 'My Profile'}</h1>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\submit\page.tsx:182:              {t('logout') || 'Logout from AgriSense'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\submit\page.tsx:190:              <Label className="text-text-high font-semibold">{t('name') || 'Name'}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\submit\page.tsx:194:              <Label className="text-text-high font-semibold">{t('phone_number') || 'Phone Number'}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\submit\page.tsx:198:              <Label className="text-text-high font-semibold">{t('state') || 'State'}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\submit\page.tsx:200:                <option value="">{t('select_state') || 'Select State'}</option>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\submit\page.tsx:207:              <Label className="text-text-high font-semibold">{t('city') || 'City'}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\submit\page.tsx:209:                <option value="">{t('select_city') || 'Select City'}</option>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\submit\page.tsx:216:              <Label className="text-text-high font-semibold">{t('constituency') || 'Constituency'}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\submit\page.tsx:218:                <option value="">{t('select_constituency') || 'Select Constituency'}</option>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\submit\page.tsx:225:              <Label className="text-text-high font-semibold">{t('gram_panchayat') || 'Gram Panchayat'}</Label>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\submit\page.tsx:236:              {loading ? (t('submitting') || 'Saving…') : (t('save_profile') || 'Save Profile')}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\weather\page.tsx:63:        params.set('lat', String(geo.lat));
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\weather\page.tsx:64:        params.set('lon', String(geo.lon));
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\weather\page.tsx:66:        if (state) params.set('state', state);
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\weather\page.tsx:67:        if (city) params.set('city', city);
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\weather\page.tsx:97:          qs.set('lat', String(geo.lat));
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\weather\page.tsx:98:          qs.set('lon', String(geo.lon));
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\weather\page.tsx:100:          if (state) qs.set('state', state);
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\weather\page.tsx:101:          if (city) qs.set('city', city);
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\weather\page.tsx:118:        <h1 className="text-3xl font-bold tracking-tight text-gray-900 dark:text-gray-100">{t('weather')} & {t('advisories')}</h1>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\weather\page.tsx:119:        <p className="text-gray-500 dark:text-gray-400 mt-1">{t('complete_profile_weather')}</p>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\weather\page.tsx:144:              <Button onClick={load} className="flex-1">{t('weather')}</Button>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\weather\page.tsx:145:              <VoiceButton onTranscript={async () => { await load(); setTimeout(() => { const lines = advisories.map((a) => a.text); if (lines.length) speakLines(lines); }, 150); }} title={t('voice') || 'Voice'} />
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\weather\page.tsx:173:                <IconButton aria-label={t('speak') || 'Speak'} title={t('speak') || 'Speak'} onClick={() => { const lines = advisories.map((a) => a.text); if (lines.length) speakLines(lines); }}>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\weather\page.tsx:235:                    title={t('speak') || 'Speak'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\app\weather\page.tsx:238:                    {t('speak') || 'Speak'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\components\FloatingMicFab.tsx:73:        aria-label={t('voice') || 'Voice Assistant'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\components\FloatingMicFab.tsx:74:        title={t('voice') || 'Voice Assistant'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\components\Header.tsx:83:  const currentLabel = supportedLocales.find((s) => s.code === locale)?.label || (t('language') || 'Language');
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\components\Header.tsx:106:            <button onClick={() => setLangOpen((o) => !o)} className="inline-flex items-center gap-1.5 text-base font-medium text-gray-700 dark:text-gray-200 hover:text-brand dark:hover:text-brand-400 transition-colors" aria-haspopup="menu" aria-expanded={langOpen} title={t('language') || 'Language'}>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\components\Header.tsx:117:              title={t('my_alerts') || 'Alerts'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\components\Header.tsx:118:              aria-label={t('my_alerts') || 'Alerts'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\components\Header.tsx:140:                  {dataSaver ? (t('data_saver_on') || 'Data Saver: ON') : (t('data_saver_off') || 'Data Saver: OFF')}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\components\Header.tsx:151:                {t('login') || 'Login'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\components\voice\VoiceButton.tsx:63:      <button type="button" className={`inline-flex items-center rounded-md border px-3 py-1.5 text-sm opacity-50 cursor-not-allowed dark:border-gray-700 dark:text-gray-100 ${className || ''}`} title={title || t('voice_not_supported') || 'Voice not supported'}>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\components\voice\VoiceButton.tsx:64:        <Mic className="w-4 h-4 mr-1" /> {t('voice') || 'Voice'}
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\components\voice\VoiceButton.tsx:70:    <button type="button" onClick={recording ? stop : start} className={`inline-flex items-center rounded-md border px-3 py-1.5 text-sm hover:border-brand dark:border-gray-700 dark:text-gray-100 ${className || ''}`} title={title || (recording ? (t('stop') || 'Stop') : (t('voice') || 'Voice'))}>
+f:\AgriSense\Krishi_Sakhi-AI-Powered-Farmer-Companion\client\src\components\voice\VoiceButton.tsx:72:      {recording ? (t('stop') || 'Stop') : (t('voice') || 'Voice')}
