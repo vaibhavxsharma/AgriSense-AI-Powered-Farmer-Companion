@@ -310,3 +310,5 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
   <a href="https://krishi-sakhi-nu.vercel.app">Website</a>
 </p>
 
+#   A g r i S e n s e - A I - P o w e r e d - F a r m e r - C o m p a n i o n  
+ 
